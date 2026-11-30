@@ -1,0 +1,62 @@
+{
+  "globals": {
+    "interval": 20,
+    "repeat": 300,
+    "popup_close": 120,
+    "telegram_token": "9003371320:AAG4Q-v-FlW2YQD1KZ57ULk26P_9Rtoxk_I",
+    "telegram_chat": "626654712"
+  },
+  "rules": [
+    {
+      "id": "1",
+      "enabled": false,
+      "flytoday": true,
+      "alibaba": true,
+      "url": "",
+      "origin": "تهران",
+      "destination": "مشهد",
+      "date_from": "2026-12-02",
+      "date_to": "2026-12-02",
+      "time_from": "00:00",
+      "time_to": "23:59",
+      "max_price": 30000000,
+      "unit": "Rial",
+      "passengers": 1,
+      "exclude": "سالني"
+    },
+    {
+      "id": "1796046386.823044",
+      "enabled": false,
+      "flytoday": true,
+      "alibaba": true,
+      "url": "",
+      "origin": "تهران",
+      "destination": "مشهد",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-01",
+      "time_from": "15:00",
+      "time_to": "23:59",
+      "max_price": 30000000,
+      "unit": "Rial",
+      "passengers": 1,
+      "exclude": "سالني"
+    },
+    {
+      "id": "1796056718.0926523",
+      "enabled": true,
+      "flytoday": true,
+      "alibaba": true,
+      "url": "",
+      "origin": "مشهد",
+      "destination": "کرمان",
+      "date_from": "2026-12-01",
+      "date_to": "2026-12-02",
+      "time_from": "00:00",
+      "time_to": "23:59",
+      "max_price": 30000000,
+      "unit": "Rial",
+      "passengers": 1,
+      "exclude": ""
+    }
+  ]
+}
